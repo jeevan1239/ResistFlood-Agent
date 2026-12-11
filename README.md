@@ -159,3 +159,5 @@ See `.env.example` for the full list with descriptions.
 | Chunk size warning | JS bundle >500 kB | Expected for this dependency set; does not affect correctness |
 | OSRM demo server | 1 req/sec rate limit | Client-side debounce already implemented |
 | Gemini free tier | ~10 RPM | Exponential backoff already implemented in `gemini.js` |
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
